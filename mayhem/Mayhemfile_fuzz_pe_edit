@@ -1,0 +1,11 @@
+project: savantenvs/bearparser
+target: fuzz_pe_edit
+
+cmds:
+  - cmd: /mayhem/fuzz_pe_edit
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pe_edit/testsuite
